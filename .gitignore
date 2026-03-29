@@ -1,0 +1,24 @@
+## Build results
+bin/
+obj/
+
+## NuGet
+*.nupkg
+**/packages/*
+
+## Reqnroll generated
+*.feature.cs
+
+## User-specific files
+*.user
+*.suo
+*.rsuser
+
+## VS / Rider
+.vs/
+.idea/
+*.DotSettings.user
+
+## Test results
+TestResults/
+Logs/
